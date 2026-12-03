@@ -45,7 +45,7 @@
     <!-- Profile -->
     <string name="profile_title">User Profile</string>
     <string name="profile_name">Aliyan Akmal</string>
-    <string name="profile_email">abc@example.com</string>
+    <string name="profile_email">aliyanakmal2002@gmail.com</string>
     <string name="profile_role">Student (Artificial Intelligence)</string>
     <string name="btn_logout">Logout</string>
 
