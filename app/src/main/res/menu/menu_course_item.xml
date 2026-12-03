@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/popup_view_details"
+        android:title="View Details" />
+
+    <item
+        android:id="@+id/popup_mark_completed"
+        android:title="Mark 100% Completed" />
+
+    <item
+        android:id="@+id/popup_delete"
+        android:title="Delete Course" />
+</menu>

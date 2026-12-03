@@ -67,11 +67,11 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="8dp"
-                android:background="@drawable/ic_logo"
-                android:paddingHorizontal="8dp"
-                android:paddingVertical="2dp"
+                android:background="@drawable/bg_badge"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="4dp"
                 android:text="@string/profile_role"
-                android:textColor="@color/white"
+                android:textColor="@color/primary_color"
                 android:textSize="12sp"
                 android:textStyle="bold" />
         </LinearLayout>
